@@ -1,0 +1,16 @@
+{
+  "name": "sghss-backend",
+  "version": "1.0.0",
+  "description": "API RESTful do Sistema de Gestão Hospitalar (SGHSS)\r ## Como rodar\r 1. `npm install`\r 2. configurar `.env`\r 3. `npm run dev`",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
